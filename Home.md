@@ -13,3 +13,9 @@ Welcome to the Blogs wiki!
 3. LVS（HAProxy）+ keepalived
 4. Nginx + keepalived
 5. F5
+
+### WEB
+#### 访问加速
+1. CDN
+2. GAAP(腾讯云)
+3. IAI（腾讯云）
